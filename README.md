@@ -21,11 +21,10 @@ A personal AI engineering learning roadmap through February 2027. Tick each topi
 
 - [ ] Phase 2 completed | Completed on: YYYY-MM-DD
 
-## Phase 3 — PostgreSQL & Generative AI
+## Phase 3 — PostgreSQL & LangChain
 **Target: 28 February 2027**
 
 - [ ] PostgreSQL — SQL queries, joins and database design | Completed on: YYYY-MM-DD
-- [ ] Generative AI — fundamentals | Completed on: YYYY-MM-DD
 - [ ] LangChain — building applications with LLMs | Completed on: YYYY-MM-DD
 
 - [ ] Phase 3 completed | Completed on: YYYY-MM-DD
