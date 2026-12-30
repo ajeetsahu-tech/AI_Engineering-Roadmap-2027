@@ -1,6 +1,6 @@
 # AI Engineering Roadmap 2027
 
-A personal learning roadmap for January 2027. Tick each topic as you finish it and replace YYYY-MM-DD with the date you completed it (for example, 2027-01-08).
+A personal AI engineering learning roadmap through February 2027. Tick each topic as you finish it and replace YYYY-MM-DD with the date you completed it (for example, 2027-01-08).
 
 ## Phase 1 — Machine Learning & Deep Learning
 **Target: 10 January 2027**
@@ -21,4 +21,13 @@ A personal learning roadmap for January 2027. Tick each topic as you finish it a
 
 - [ ] Phase 2 completed | Completed on: YYYY-MM-DD
 
-Further milestones will be planned after Phase 2.
+## Phase 3 — PostgreSQL & Generative AI
+**Target: 28 February 2027**
+
+- [ ] PostgreSQL — SQL queries, joins and database design | Completed on: YYYY-MM-DD
+- [ ] Generative AI — fundamentals | Completed on: YYYY-MM-DD
+- [ ] LangChain — building applications with LLMs | Completed on: YYYY-MM-DD
+
+- [ ] Phase 3 completed | Completed on: YYYY-MM-DD
+
+This is my roadmap through February 2027. More phases will be added as I plan my next steps.
