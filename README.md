@@ -29,4 +29,4 @@ A personal AI engineering learning roadmap through February 2027. Tick each topi
 
 - [ ] Phase 3 completed | Completed on: YYYY-MM-DD
 
-This is my roadmap through February 2027. More phases will be added as I plan my next steps.
+This roadmap is planned until February. I'll keep adding more topics and goals as I progress.
